@@ -1,0 +1,4331 @@
+{
+  "DELETE organisations": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "DELETE schema": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, PUT"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "DELETE schemas": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "DELETE schemas slash": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "GET organisations slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/organisations"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/organisations\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "GET schema slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/schemas/schema-object"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/schemas/schema-object\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "GET schema.json slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/schemas/schema-object/schema.json"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/schemas/schema-object/schema.json\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "GET schemas slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/schemas"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/schemas\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "GET schemas slash met query": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/schemas?q=bier"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/schemas?q=bier\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "HEAD schemas": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "HEAD schemas slash": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "OPTIONS zonder origin": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "OPTIONS zonder origin onbekend pad": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "PATCH onbekend pad": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "PATCH schema": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, PUT"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "PATCH schemas": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "POST filters": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, PUT"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "POST organisations slash": {
+    "status": 307,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/organisations"
+      ]
+    },
+    "body": ""
+  },
+  "POST schema": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, PUT"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "POST schema.json": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "POST schemas slash": {
+    "status": 307,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/schemas"
+      ]
+    },
+    "body": ""
+  },
+  "PUT organisations": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "PUT schemas": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "cors 400": {
+    "status": 400,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"expected 'page' to be of type int\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"expected 'page' to be of type int\"}]}"
+  },
+  "cors 404": {
+    "status": 404,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "cors 405": {
+    "status": 405,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "cors GET": {
+    "status": 200,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "cors GET same origin": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "cors POST": {
+    "status": 201,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10000\",\"label\":\"Ministerie van Voorbeelden\"}"
+  },
+  "cors openapi.json": {
+    "status": 200,
+    "headers": {
+      "Accept-Ranges": [
+        "bytes"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Last-Modified": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "sha256:e8a4a00d66a71019ba6c0cb6a3c287c51b5046fb881ff24cdaa523c41b9f9dfe"
+  },
+  "cors preflight alleen origin": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version,X-Api-Key"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET, POST"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight niet toegestane header": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version,X-Api-Key"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET, POST"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight onbekend pad": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version,X-Api-Key"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight organisations": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version,X-Api-Key"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET, POST"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight schema PUT": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version,X-Api-Key"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET, PUT"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight schemas": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version,X-Api-Key"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET, POST"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors schema.json": {
+    "status": 200,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/schema+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"properties\": {\n    \"naam\": {\n      \"description\": \"\\u003cb\\u003e\\u0026\\u003c/b\\u003e\",\n      \"type\": \"string\"\n    }\n  },\n  \"title\": \"Bier\",\n  \"type\": \"object\"\n}"
+  },
+  "database weg": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal server error\",\"status\":500,\"detail\":\"Internal server error\"}"
+  },
+  "database weg POST organisatie": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal server error\",\"status\":500,\"detail\":\"Internal server error\"}"
+  },
+  "database weg POST schema": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"kan organisatie niet ophalen: sql: database is closed\",\"status\":500,\"detail\":\"kan organisatie niet ophalen: sql: database is closed\"}"
+  },
+  "database weg PUT schema": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal server error\",\"status\":500,\"detail\":\"Internal server error\"}"
+  },
+  "database weg filters": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal server error\",\"status\":500,\"detail\":\"Internal server error\"}"
+  },
+  "database weg organisaties": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal server error\",\"status\":500,\"detail\":\"Internal server error\"}"
+  },
+  "database weg schema": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal server error\",\"status\":500,\"detail\":\"Internal server error\"}"
+  },
+  "database weg schema.json": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"sql: database is closed\",\"status\":500,\"detail\":\"sql: database is closed\"}"
+  },
+  "dubbele slash": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "filters": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"rootType\",\"label\":\"Type\",\"description\":\"Het type van het schema.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"number\",\"label\":\"Number\",\"description\":\"Schema beschrijft een getal.\",\"count\":1,\"selected\":false},{\"value\":\"object\",\"label\":\"Object\",\"description\":\"Schema beschrijft een object.\",\"count\":1,\"selected\":false},{\"value\":\"unknown\",\"label\":\"Onbekend\",\"description\":\"Geen expliciet root type (bijv. allOf of $ref).\",\"count\":2,\"selected\":false}]},{\"key\":\"dialect\",\"label\":\"JSON Schema dialect\",\"description\":\"Het JSON Schema dialect zoals opgegeven in $schema.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"2020-12\",\"label\":\"Draft 2020-12\",\"description\":\"JSON Schema dialect 2020-12.\",\"count\":2,\"selected\":false},{\"value\":\"unknown\",\"label\":\"Onbekend\",\"description\":\"Geen herkenbaar $schema dialect.\",\"count\":1,\"selected\":false},{\"value\":\"oas-3.1\",\"label\":\"OpenAPI 3.1\",\"description\":\"OpenAPI 3.1 base dialect.\",\"count\":1,\"selected\":false}]}]"
+  },
+  "filters met dialect": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"rootType\",\"label\":\"Type\",\"description\":\"Het type van het schema.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"number\",\"label\":\"Number\",\"description\":\"Schema beschrijft een getal.\",\"count\":1,\"selected\":false}]},{\"key\":\"dialect\",\"label\":\"JSON Schema dialect\",\"description\":\"Het JSON Schema dialect zoals opgegeven in $schema.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"2020-12\",\"label\":\"Draft 2020-12\",\"description\":\"JSON Schema dialect 2020-12.\",\"count\":2,\"selected\":false},{\"value\":\"unknown\",\"label\":\"Onbekend\",\"description\":\"Geen herkenbaar $schema dialect.\",\"count\":1,\"selected\":false},{\"value\":\"oas-3.1\",\"label\":\"OpenAPI 3.1\",\"description\":\"OpenAPI 3.1 base dialect.\",\"count\":1,\"selected\":true}]}]"
+  },
+  "filters met rootType": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"rootType\",\"label\":\"Type\",\"description\":\"Het type van het schema.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"number\",\"label\":\"Number\",\"description\":\"Schema beschrijft een getal.\",\"count\":1,\"selected\":false},{\"value\":\"object\",\"label\":\"Object\",\"description\":\"Schema beschrijft een object.\",\"count\":1,\"selected\":true},{\"value\":\"unknown\",\"label\":\"Onbekend\",\"description\":\"Geen expliciet root type (bijv. allOf of $ref).\",\"count\":2,\"selected\":false}]},{\"key\":\"dialect\",\"label\":\"JSON Schema dialect\",\"description\":\"Het JSON Schema dialect zoals opgegeven in $schema.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"2020-12\",\"label\":\"Draft 2020-12\",\"description\":\"JSON Schema dialect 2020-12.\",\"count\":1,\"selected\":false}]}]"
+  },
+  "filters met zoekterm": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"rootType\",\"label\":\"Type\",\"description\":\"Het type van het schema.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"object\",\"label\":\"Object\",\"description\":\"Schema beschrijft een object.\",\"count\":1,\"selected\":false}]},{\"key\":\"dialect\",\"label\":\"JSON Schema dialect\",\"description\":\"Het JSON Schema dialect zoals opgegeven in $schema.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"2020-12\",\"label\":\"Draft 2020-12\",\"description\":\"JSON Schema dialect 2020-12.\",\"count\":1,\"selected\":false}]}]"
+  },
+  "filters negeert page": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"rootType\",\"label\":\"Type\",\"description\":\"Het type van het schema.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"number\",\"label\":\"Number\",\"description\":\"Schema beschrijft een getal.\",\"count\":1,\"selected\":false},{\"value\":\"object\",\"label\":\"Object\",\"description\":\"Schema beschrijft een object.\",\"count\":1,\"selected\":false},{\"value\":\"unknown\",\"label\":\"Onbekend\",\"description\":\"Geen expliciet root type (bijv. allOf of $ref).\",\"count\":2,\"selected\":false}]},{\"key\":\"dialect\",\"label\":\"JSON Schema dialect\",\"description\":\"Het JSON Schema dialect zoals opgegeven in $schema.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"2020-12\",\"label\":\"Draft 2020-12\",\"description\":\"JSON Schema dialect 2020-12.\",\"count\":2,\"selected\":false},{\"value\":\"unknown\",\"label\":\"Onbekend\",\"description\":\"Geen herkenbaar $schema dialect.\",\"count\":1,\"selected\":false},{\"value\":\"oas-3.1\",\"label\":\"OpenAPI 3.1\",\"description\":\"OpenAPI 3.1 base dialect.\",\"count\":1,\"selected\":false}]}]"
+  },
+  "filters onbekende dialect": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"rootType\",\"label\":\"Type\",\"description\":\"Het type van het schema.\",\"type\":\"multi-select\",\"options\":[]},{\"key\":\"dialect\",\"label\":\"JSON Schema dialect\",\"description\":\"Het JSON Schema dialect zoals opgegeven in $schema.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"2020-12\",\"label\":\"Draft 2020-12\",\"description\":\"JSON Schema dialect 2020-12.\",\"count\":2,\"selected\":false},{\"value\":\"onbekend\",\"label\":\"onbekend\",\"description\":null,\"count\":0,\"selected\":true},{\"value\":\"unknown\",\"label\":\"Onbekend\",\"description\":\"Geen herkenbaar $schema dialect.\",\"count\":1,\"selected\":false},{\"value\":\"oas-3.1\",\"label\":\"OpenAPI 3.1\",\"description\":\"OpenAPI 3.1 base dialect.\",\"count\":1,\"selected\":false}]}]"
+  },
+  "filters q dubbel": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error on field 'Query' of type 'SchemaFiltersParams': multiple values not supported\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error on field 'Query' of type 'SchemaFiltersParams': multiple values not supported\"}]}"
+  },
+  "filters slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/schemas/filters"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/schemas/filters\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "filters zonder resultaten": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"rootType\",\"label\":\"Type\",\"description\":\"Het type van het schema.\",\"type\":\"multi-select\",\"options\":[]},{\"key\":\"dialect\",\"label\":\"JSON Schema dialect\",\"description\":\"Het JSON Schema dialect zoals opgegeven in $schema.\",\"type\":\"multi-select\",\"options\":[]}]"
+  },
+  "frontend pad schema": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "frontend pad schemas": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "health": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "hoofdletters": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "onbekend pad": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "openapi.json": {
+    "status": 200,
+    "headers": {
+      "Accept-Ranges": [
+        "bytes"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Last-Modified": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "sha256:e8a4a00d66a71019ba6c0cb6a3c287c51b5046fb881ff24cdaa523c41b9f9dfe"
+  },
+  "openapi.json HEAD": {
+    "status": 200,
+    "headers": {
+      "Accept-Ranges": [
+        "bytes"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Last-Modified": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "openapi.json POST": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, HEAD"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "openapi.json met query": {
+    "status": 200,
+    "headers": {
+      "Accept-Ranges": [
+        "bytes"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Last-Modified": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "sha256:e8a4a00d66a71019ba6c0cb6a3c287c51b5046fb881ff24cdaa523c41b9f9dfe"
+  },
+  "openapi.json slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/openapi.json"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/openapi.json\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "openapi.yaml": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "organisatie aanmaken label overschreven door TOOI": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10000\",\"label\":\"Ministerie van Voorbeelden\"}"
+  },
+  "organisatie aanmaken met label": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://example.org/organisaties/ander\",\"label\":\"Ander\"}"
+  },
+  "organisatie aanmaken onbekend bij TOOI": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Invalid input\",\"status\":400,\"detail\":\"label is required\",\"errors\":[{\"in\":\"body\",\"location\":\"#/label\",\"code\":\"required\",\"detail\":\"label is required\"}]}"
+  },
+  "organisatie aanmaken via TOOI": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10000\",\"label\":\"Ministerie van Voorbeelden\"}"
+  },
+  "organisatie aanmaken zonder label": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Invalid input\",\"status\":400,\"detail\":\"label is required\",\"errors\":[{\"in\":\"body\",\"location\":\"#/label\",\"code\":\"required\",\"detail\":\"label is required\"}]}"
+  },
+  "organisatie dubbel": {
+    "status": 409,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Organisation already exists\",\"status\":409,\"detail\":\"organisation already exists\",\"errors\":[{\"in\":\"body\",\"location\":\"#/uri\",\"code\":\"conflict\",\"detail\":\"organisation already exists\"}]}"
+  },
+  "organisatie dubbel met spaties": {
+    "status": 409,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Organisation already exists\",\"status\":409,\"detail\":\"organisation already exists\",\"errors\":[{\"in\":\"body\",\"location\":\"#/uri\",\"code\":\"conflict\",\"detail\":\"organisation already exists\"}]}"
+  },
+  "organisatie geen url": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Invalid input\",\"status\":400,\"detail\":\"must be a valid URL\",\"errors\":[{\"in\":\"body\",\"location\":\"#/uri\",\"code\":\"url\",\"detail\":\"must be a valid URL\"}]}"
+  },
+  "organisatie leeg object": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Invalid input\",\"status\":400,\"detail\":\"must be a valid URL\",\"errors\":[{\"in\":\"body\",\"location\":\"#/uri\",\"code\":\"url\",\"detail\":\"must be a valid URL\"}]}"
+  },
+  "organisatie lege body": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Invalid input\",\"status\":400,\"detail\":\"must be a valid URL\",\"errors\":[{\"in\":\"body\",\"location\":\"#/uri\",\"code\":\"url\",\"detail\":\"must be a valid URL\"}]}"
+  },
+  "organisatie met onbekende velden": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://example.org/organisaties/ander\",\"label\":\"Ander\"}"
+  },
+  "organisatie ongeldige json": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: unexpected EOF\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: unexpected EOF\"}]}"
+  },
+  "organisatie op id": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "organisatie verkeerd json-type": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: json: cannot unmarshal number into Go struct field Organisation.uri of type string\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: json: cannot unmarshal number into Go struct field Organisation.uri of type string\"}]}"
+  },
+  "organisaties": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/organisations?page=1\u0026perPage=100\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/organisations?page=1\u0026perPage=100\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/organisations?page=1\u0026perPage=100\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "100"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},{\"uri\":\"https://example.org/organisaties/leeg\",\"label\":\"Zonder schemas\"}]"
+  },
+  "organisaties organisation filter": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/organisations?organisation=https%3A%2F%2Fidentifier.overheid.nl%2Ftooi%2Fid%2Foorg%2Foorg10103\u0026page=1\u0026perPage=100\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/organisations?organisation=https%3A%2F%2Fidentifier.overheid.nl%2Ftooi%2Fid%2Foorg%2Foorg10103\u0026page=1\u0026perPage=100\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/organisations?organisation=https%3A%2F%2Fidentifier.overheid.nl%2Ftooi%2Fid%2Foorg%2Foorg10103\u0026page=1\u0026perPage=100\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "100"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},{\"uri\":\"https://example.org/organisaties/leeg\",\"label\":\"Zonder schemas\"}]"
+  },
+  "organisaties page geen getal": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"expected 'page' to be of type int\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"expected 'page' to be of type int\"}]}"
+  },
+  "organisaties pagina 2": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "2"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/organisations?page=1\u0026perPage=100\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/organisations?page=1\u0026perPage=100\u003e; rel=\"prev\", \u003chttp://\u003chost\u003e/v1/organisations?page=2\u0026perPage=100\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/organisations?page=1\u0026perPage=100\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "100"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[]"
+  },
+  "organisaties perPage 101": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListOrganisationsParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListOrganisationsParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\"}]}"
+  },
+  "organisaties perPage negatief": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListOrganisationsParams.PerPage' Error:Field validation for 'PerPage' failed on the 'min' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListOrganisationsParams.PerPage' Error:Field validation for 'PerPage' failed on the 'min' tag\"}]}"
+  },
+  "organisaties perPage wordt genegeerd": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/organisations?page=1\u0026perPage=100\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/organisations?page=1\u0026perPage=100\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/organisations?page=1\u0026perPage=100\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "100"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"},{\"uri\":\"https://example.org/organisaties/leeg\",\"label\":\"Zonder schemas\"}]"
+  },
+  "panic": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "panic POST": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "panic met origin": {
+    "status": 500,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version,Link,Total-Count,Total-Pages,Per-Page,Current-Page"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "panic schema.json": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "root": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "schema": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\",\"content\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"naam\":{\"description\":\"\\u003cb\\u003e\\u0026\\u003c/b\\u003e\",\"type\":\"string\"}},\"title\":\"Bier\",\"type\":\"object\"}}"
+  },
+  "schema aanmaken als text/plain": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003cshortid\u003e\",\"title\":\"Adres\",\"description\":\"Een adres \\u003c\\u0026\\u003e\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema aanmaken als yaml": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003cshortid\u003e\",\"dialect\":\"unknown\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema aanmaken body te groot": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: http: request body too large\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: http: request body too large\"}]}"
+  },
+  "schema aanmaken contact half": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Validatie mislukt: ontbrekende of ongeldige eigenschappen\",\"status\":400,\"detail\":\"contact.email is verplicht; contact.url is verplicht\",\"errors\":[{\"in\":\"body\",\"location\":\"#/contact/email\",\"code\":\"required\",\"detail\":\"contact.email is verplicht\"},{\"in\":\"body\",\"location\":\"#/contact/url\",\"code\":\"required\",\"detail\":\"contact.url is verplicht\"}]}"
+  },
+  "schema aanmaken json array": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: json: cannot unmarshal array into Go value of type models.SchemaPost\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: json: cannot unmarshal array into Go value of type models.SchemaPost\"}]}"
+  },
+  "schema aanmaken leeg object": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'SchemaPost.SchemaUrl' Error:Field validation for 'SchemaUrl' failed on the 'required_without' tag\\nKey: 'SchemaPost.SchemaBody' Error:Field validation for 'SchemaBody' failed on the 'required_without' tag\\nKey: 'SchemaPost.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'SchemaPost.SchemaUrl' Error:Field validation for 'SchemaUrl' failed on the 'required_without' tag\\nKey: 'SchemaPost.SchemaBody' Error:Field validation for 'SchemaBody' failed on the 'required_without' tag\\nKey: 'SchemaPost.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\"}]}"
+  },
+  "schema aanmaken lege body": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"schema input ontbreekt\",\"status\":400,\"detail\":\"schema input ontbreekt\"}"
+  },
+  "schema aanmaken met bestaand id": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"schema-number\",\"title\":\"Adres\",\"description\":\"Een adres \\u003c\\u0026\\u003e\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema aanmaken met eigen id": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"mijn-id\",\"title\":\"Adres\",\"description\":\"Een adres \\u003c\\u0026\\u003e\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema aanmaken met onbekende velden": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003cshortid\u003e\",\"title\":\"Adres\",\"description\":\"Een adres \\u003c\\u0026\\u003e\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema aanmaken met schemaBody": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003cshortid\u003e\",\"title\":\"Adres\",\"description\":\"Een adres \\u003c\\u0026\\u003e\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema aanmaken met schemaUrl": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003cshortid\u003e\",\"schemaUrl\":\"http://\u003cbron\u003e/adres.json\",\"title\":\"Adres via URL\",\"dialect\":\"draft-07\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema aanmaken met schemaUrl en schemaBody": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003cshortid\u003e\",\"schemaUrl\":\"http://\u003cbron\u003e/adres.json\",\"title\":\"Adres\",\"description\":\"Een adres \\u003c\\u0026\\u003e\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema aanmaken nieuwe organisatie via TOOI": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003cshortid\u003e\",\"title\":\"Adres\",\"description\":\"Een adres \\u003c\\u0026\\u003e\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema aanmaken ongeldige json": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: unexpected EOF\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: unexpected EOF\"}]}"
+  },
+  "schema aanmaken organisatie geen TOOI-uri": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"fout bij ophalen organisatie: ongeldig argument, geef een volledige URI of (type, id)\",\"status\":400,\"detail\":\"fout bij ophalen organisatie: ongeldig argument, geef een volledige URI of (type, id)\"}"
+  },
+  "schema aanmaken organisatie onbekend bij TOOI": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"fout bij ophalen organisatie: organisation not found: https://identifier.overheid.nl/tooi/id/oorg/oorg99999\",\"status\":400,\"detail\":\"fout bij ophalen organisatie: organisation not found: https://identifier.overheid.nl/tooi/id/oorg/oorg99999\"}"
+  },
+  "schema aanmaken organisationUri geen url": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'SchemaPost.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'url' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'SchemaPost.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'url' tag\"}]}"
+  },
+  "schema aanmaken schemaBody array": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"invalid JSON Schema (parse): json: cannot unmarshal array into Go value of type map[string]interface {}\",\"status\":400,\"detail\":\"invalid JSON Schema (parse): json: cannot unmarshal array into Go value of type map[string]interface {}\"}"
+  },
+  "schema aanmaken schemaBody geen json": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"invalid JSON Schema (parse): invalid character 'k' looking for beginning of object key string\",\"status\":400,\"detail\":\"invalid JSON Schema (parse): invalid character 'k' looking for beginning of object key string\"}"
+  },
+  "schema aanmaken schemaBody leeg object": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Validatie mislukt: ontbrekende of ongeldige eigenschappen\",\"status\":400,\"detail\":\"schema-inhoud ontbreekt\",\"errors\":[{\"in\":\"body\",\"location\":\"#/schemaUrl\",\"code\":\"invalid\",\"detail\":\"schema-inhoud ontbreekt\"}]}"
+  },
+  "schema aanmaken schemaBody spaties": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"schema input ontbreekt\",\"status\":400,\"detail\":\"schema input ontbreekt\"}"
+  },
+  "schema aanmaken schemaUrl 404": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"kan schema niet ophalen: status 404: 404 page not found\",\"status\":400,\"detail\":\"kan schema niet ophalen: status 404: 404 page not found\"}"
+  },
+  "schema aanmaken schemaUrl geen json": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"invalid JSON Schema (parse): invalid character 'k' looking for beginning of object key string\",\"status\":400,\"detail\":\"invalid JSON Schema (parse): invalid character 'k' looking for beginning of object key string\"}"
+  },
+  "schema aanmaken schemaUrl geen url": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'SchemaPost.SchemaUrl' Error:Field validation for 'SchemaUrl' failed on the 'url' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'SchemaPost.SchemaUrl' Error:Field validation for 'SchemaUrl' failed on the 'url' tag\"}]}"
+  },
+  "schema aanmaken verkeerd json-type": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: json: cannot unmarshal number into Go struct field SchemaPost.schemaBody of type string\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: json: cannot unmarshal number into Go struct field SchemaPost.schemaBody of type string\"}]}"
+  },
+  "schema aanmaken zonder contact": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Validatie mislukt: ontbrekende of ongeldige eigenschappen\",\"status\":400,\"detail\":\"contact.name is verplicht; contact.email is verplicht; contact.url is verplicht\",\"errors\":[{\"in\":\"body\",\"location\":\"#/contact/name\",\"code\":\"required\",\"detail\":\"contact.name is verplicht\"},{\"in\":\"body\",\"location\":\"#/contact/email\",\"code\":\"required\",\"detail\":\"contact.email is verplicht\"},{\"in\":\"body\",\"location\":\"#/contact/url\",\"code\":\"required\",\"detail\":\"contact.url is verplicht\"}]}"
+  },
+  "schema aanmaken zonder content-type": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003cshortid\u003e\",\"title\":\"Adres\",\"description\":\"Een adres \\u003c\\u0026\\u003e\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema aanmaken zonder organisationUri": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'SchemaPost.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'SchemaPost.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\"}]}"
+  },
+  "schema aanmaken zonder schema": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'SchemaPost.SchemaUrl' Error:Field validation for 'SchemaUrl' failed on the 'required_without' tag\\nKey: 'SchemaPost.SchemaBody' Error:Field validation for 'SchemaBody' failed on the 'required_without' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'SchemaPost.SchemaUrl' Error:Field validation for 'SchemaUrl' failed on the 'required_without' tag\\nKey: 'SchemaPost.SchemaBody' Error:Field validation for 'SchemaBody' failed on the 'required_without' tag\"}]}"
+  },
+  "schema bijwerken": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"schema-object\",\"title\":\"Bier v2\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema bijwerken alleen schemaBody": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'UpdateSchemaInput.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'UpdateSchemaInput.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\"}]}"
+  },
+  "schema bijwerken filters als id": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"'' moet als nieuw schema geregistreerd worden via POST\",\"status\":404,\"detail\":\"'' moet als nieuw schema geregistreerd worden via POST\"}"
+  },
+  "schema bijwerken id in body genegeerd": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"schema-object\",\"dialect\":\"unknown\",\"rootType\":\"string\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema bijwerken id ongeldige utf8": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Invalid input\",\"status\":400,\"detail\":\"id must be valid UTF-8\",\"errors\":[{\"in\":\"path\",\"location\":\"#/id\",\"code\":\"invalid\",\"detail\":\"id must be valid UTF-8\"}]}"
+  },
+  "schema bijwerken json array": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: json: cannot unmarshal array into Go value of type models.UpdateSchemaInput\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: json: cannot unmarshal array into Go value of type models.UpdateSchemaInput\"}]}"
+  },
+  "schema bijwerken leeg object": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'UpdateSchemaInput.SchemaUrl' Error:Field validation for 'SchemaUrl' failed on the 'required_without' tag\\nKey: 'UpdateSchemaInput.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'UpdateSchemaInput.SchemaUrl' Error:Field validation for 'SchemaUrl' failed on the 'required_without' tag\\nKey: 'UpdateSchemaInput.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\"}]}"
+  },
+  "schema bijwerken lege body": {
+    "status": 403,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"organisationUri komt niet overeen met eigenaar van dit schema\",\"status\":403,\"detail\":\"organisationUri komt niet overeen met eigenaar van dit schema\"}"
+  },
+  "schema bijwerken onbekend": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"'' moet als nieuw schema geregistreerd worden via POST\",\"status\":404,\"detail\":\"'' moet als nieuw schema geregistreerd worden via POST\"}"
+  },
+  "schema bijwerken onbekend met schemaUrl": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"'http://\u003cbron\u003e/adres.json' moet als nieuw schema geregistreerd worden via POST\",\"status\":404,\"detail\":\"'http://\u003cbron\u003e/adres.json' moet als nieuw schema geregistreerd worden via POST\"}"
+  },
+  "schema bijwerken ongeldige json": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: unexpected EOF\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: unexpected EOF\"}]}"
+  },
+  "schema bijwerken schemaBody geen json": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"invalid JSON Schema (parse): invalid character 'k' looking for beginning of object key string\",\"status\":400,\"detail\":\"invalid JSON Schema (parse): invalid character 'k' looking for beginning of object key string\"}"
+  },
+  "schema bijwerken schemaUrl 404": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"kan schema niet ophalen: status 404: 404 page not found\",\"status\":400,\"detail\":\"kan schema niet ophalen: status 404: 404 page not found\"}"
+  },
+  "schema bijwerken verkeerde organisatie": {
+    "status": 403,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"organisationUri komt niet overeen met eigenaar van dit schema\",\"status\":403,\"detail\":\"organisationUri komt niet overeen met eigenaar van dit schema\"}"
+  },
+  "schema bijwerken via schemaUrl": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"schema-object\",\"schemaUrl\":\"http://\u003cbron\u003e/adres.json\",\"title\":\"Adres via URL\",\"dialect\":\"draft-07\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+  },
+  "schema bijwerken zonder contact": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Validatie mislukt: ontbrekende of ongeldige eigenschappen\",\"status\":400,\"detail\":\"contact.name is verplicht; contact.email is verplicht; contact.url is verplicht\",\"errors\":[{\"in\":\"body\",\"location\":\"#/contact/name\",\"code\":\"required\",\"detail\":\"contact.name is verplicht\"},{\"in\":\"body\",\"location\":\"#/contact/email\",\"code\":\"required\",\"detail\":\"contact.email is verplicht\"},{\"in\":\"body\",\"location\":\"#/contact/url\",\"code\":\"required\",\"detail\":\"contact.url is verplicht\"}]}"
+  },
+  "schema bijwerken zonder eigenaar": {
+    "status": 403,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"organisationUri komt niet overeen met eigenaar van dit schema\",\"status\":403,\"detail\":\"organisationUri komt niet overeen met eigenaar van dit schema\"}"
+  },
+  "schema bijwerken zonder schema": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: Key: 'UpdateSchemaInput.SchemaUrl' Error:Field validation for 'SchemaUrl' failed on the 'required_without' tag\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: Key: 'UpdateSchemaInput.SchemaUrl' Error:Field validation for 'SchemaUrl' failed on the 'required_without' tag\"}]}"
+  },
+  "schema id met NUL": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Invalid input\",\"status\":400,\"detail\":\"id must not contain NUL bytes\",\"errors\":[{\"in\":\"path\",\"location\":\"#/id\",\"code\":\"invalid\",\"detail\":\"id must not contain NUL bytes\"}]}"
+  },
+  "schema id met encoded slash": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "schema id met puntkomma": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "schema id met spatie": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "schema id met unicode": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "schema id ongeldige utf8": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Invalid input\",\"status\":400,\"detail\":\"id must be valid UTF-8\",\"errors\":[{\"in\":\"path\",\"location\":\"#/id\",\"code\":\"invalid\",\"detail\":\"id must be valid UTF-8\"}]}"
+  },
+  "schema met api key": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\",\"content\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"naam\":{\"description\":\"\\u003cb\\u003e\\u0026\\u003c/b\\u003e\",\"type\":\"string\"}},\"title\":\"Bier\",\"type\":\"object\"}}"
+  },
+  "schema onbekend": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "schema sourcemeta": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\",\"content\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"allOf\":[{\"type\":\"object\"}]},\"sourceMetaDependencyDetails\":[{\"from\":\"https://schemas.example.org/nl/adres\",\"to\":\"https://schemas.example.org/nl/postcode\",\"at\":\"/properties/postcode/$ref\",\"fromSchemaId\":\"schema-sourcemeta\",\"fromSchemaUrl\":\"schemas/schema-sourcemeta\",\"fromSchemaTitle\":\"Adres\"}],\"sourceMetaHealthIssues\":[{\"name\":\"description\",\"message\":\"Beschrijving ontbreekt\",\"pointers\":[\"\"]}]}"
+  },
+  "schema subpad onbekend": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "schema zonder inhoud": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}"
+  },
+  "schema.json": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/schema+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"properties\": {\n    \"naam\": {\n      \"description\": \"\\u003cb\\u003e\\u0026\\u003c/b\\u003e\",\n      \"type\": \"string\"\n    }\n  },\n  \"title\": \"Bier\",\n  \"type\": \"object\"\n}"
+  },
+  "schema.json HEAD": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "schema.json filters": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "schema.json id met NUL": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Invalid input\",\"status\":400,\"detail\":\"id must not contain NUL bytes\",\"errors\":[{\"in\":\"path\",\"location\":\"#/id\",\"code\":\"invalid\",\"detail\":\"id must not contain NUL bytes\"}]}"
+  },
+  "schema.json id ongeldige utf8": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Invalid input\",\"status\":400,\"detail\":\"id must be valid UTF-8\",\"errors\":[{\"in\":\"path\",\"location\":\"#/id\",\"code\":\"invalid\",\"detail\":\"id must be valid UTF-8\"}]}"
+  },
+  "schema.json met Accept": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/schema+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"properties\": {\n    \"naam\": {\n      \"description\": \"\\u003cb\\u003e\\u0026\\u003c/b\\u003e\",\n      \"type\": \"string\"\n    }\n  },\n  \"title\": \"Bier\",\n  \"type\": \"object\"\n}"
+  },
+  "schema.json onbekend": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "schema.json sourcemeta": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/schema+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\n  \"$schema\": \"https://json-schema.org/draft/2020-12/schema\",\n  \"allOf\": [\n    {\n      \"type\": \"object\"\n    }\n  ]\n}"
+  },
+  "schema.json zonder inhoud": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "schemas filter dialect": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?dialect=oas-3.1\u0026page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?dialect=oas-3.1\u0026page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?dialect=oas-3.1\u0026page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"}]"
+  },
+  "schemas filter en zoekterm": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?dialect=2020-12\u0026page=1\u0026perPage=20\u0026q=bier\u0026rootType=object\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?dialect=2020-12\u0026page=1\u0026perPage=20\u0026q=bier\u0026rootType=object\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?dialect=2020-12\u0026page=1\u0026perPage=20\u0026q=bier\u0026rootType=object\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"}]"
+  },
+  "schemas filter komma wordt niet gesplitst": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "schemas filter lege waarde": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026rootType=\u0026rootType=object\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026rootType=\u0026rootType=object\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026rootType=\u0026rootType=object\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"}]"
+  },
+  "schemas filter onbekende dialect": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "schemas filter rootType herhaald": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026rootType=object\u0026rootType=number\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026rootType=object\u0026rootType=number\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026rootType=object\u0026rootType=number\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"}]"
+  },
+  "schemas lege page": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas lijst": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas link met https": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttps://\u003chost\u003e/v1/schemas?page=1\u0026perPage=1\u0026q=e\u003e; rel=\"first\", \u003chttps://\u003chost\u003e/v1/schemas?page=1\u0026perPage=1\u0026q=e\u003e; rel=\"self\", \u003chttps://\u003chost\u003e/v1/schemas?page=2\u0026perPage=1\u0026q=e\u003e; rel=\"next\", \u003chttps://\u003chost\u003e/v1/schemas?page=4\u0026perPage=1\u0026q=e\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"}]"
+  },
+  "schemas link met x-forwarded-proto": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=2\u0026perPage=1\u003e; rel=\"next\", \u003chttp://\u003chost\u003e/v1/schemas?page=4\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"}]"
+  },
+  "schemas met api key": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas met bearer token": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas onbekende parameter": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?foo=bar\u0026page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?foo=bar\u0026page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?foo=bar\u0026page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas organisation wordt genegeerd": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?organisation=https%3A%2F%2Fexample.org%2Forganisaties%2Fander\u0026page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?organisation=https%3A%2F%2Fexample.org%2Forganisaties%2Fander\u0026page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?organisation=https%3A%2F%2Fexample.org%2Forganisaties%2Fander\u0026page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas page 0 is default": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas page buiten bereik": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"expected 'page' to be of type int\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"expected 'page' to be of type int\"}]}"
+  },
+  "schemas page dubbel": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error on field 'Page' of type 'ListSchemasParams': multiple values not supported\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error on field 'Page' of type 'ListSchemasParams': multiple values not supported\"}]}"
+  },
+  "schemas page geen getal": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"expected 'page' to be of type int\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"expected 'page' to be of type int\"}]}"
+  },
+  "schemas page met plusteken": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas page negatief": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListSchemasParams.Page' Error:Field validation for 'Page' failed on the 'min' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListSchemasParams.Page' Error:Field validation for 'Page' failed on the 'min' tag\"}]}"
+  },
+  "schemas page negatief en perPage te groot": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListSchemasParams.Page' Error:Field validation for 'Page' failed on the 'min' tag\\nKey: 'ListSchemasParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListSchemasParams.Page' Error:Field validation for 'Page' failed on the 'min' tag\\nKey: 'ListSchemasParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\"}]}"
+  },
+  "schemas pagina 2": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "2"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=1\u003e; rel=\"prev\", \u003chttp://\u003chost\u003e/v1/schemas?page=2\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=3\u0026perPage=1\u003e; rel=\"next\", \u003chttp://\u003chost\u003e/v1/schemas?page=4\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"}]"
+  },
+  "schemas pagina voorbij einde": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "9"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=8\u0026perPage=1\u003e; rel=\"prev\", \u003chttp://\u003chost\u003e/v1/schemas?page=9\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=4\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[]"
+  },
+  "schemas paginering": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=2\u0026perPage=1\u003e; rel=\"next\", \u003chttp://\u003chost\u003e/v1/schemas?page=4\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"}]"
+  },
+  "schemas perPage 0 is default": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas perPage 100": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=100\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=100\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=100\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "100"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas perPage 101": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListSchemasParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListSchemasParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\"}]}"
+  },
+  "schemas perPage geen getal": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"expected 'perPage' to be of type int\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"expected 'perPage' to be of type int\"}]}"
+  },
+  "schemas perPage negatief": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListSchemasParams.PerPage' Error:Field validation for 'PerPage' failed on the 'min' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListSchemasParams.PerPage' Error:Field validation for 'PerPage' failed on the 'min' tag\"}]}"
+  },
+  "schemas perPage te groot": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: Key: 'ListSchemasParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: Key: 'ListSchemasParams.PerPage' Error:Field validation for 'PerPage' failed on the 'max' tag\"}]}"
+  },
+  "schemas q dubbel": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error on field 'Query' of type 'ListSchemasParams': multiple values not supported\",\"errors\":[{\"in\":\"query\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error on field 'Query' of type 'ListSchemasParams': multiple values not supported\"}]}"
+  },
+  "schemas sourceMetaRoot is geen filter": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026sourceMetaRoot=api-register\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026sourceMetaRoot=api-register\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026sourceMetaRoot=api-register\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas zoeken": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=bier\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=bier\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=bier\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"}]"
+  },
+  "schemas zoeken hoofdletters": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=BIER\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=BIER\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=BIER\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"}]"
+  },
+  "schemas zoeken lege q": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas zoeken op beschrijving": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=percentage\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=percentage\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=percentage\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"}]"
+  },
+  "schemas zoeken procentteken": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "schemas zoeken spaties": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=++\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=++\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/schemas?page=1\u0026perPage=20\u0026q=++\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"schema-sourcemeta\",\"schemaUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json\",\"title\":\"Adres\",\"dialect\":\"2020-12\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"sourceMetaName\":\"adres\",\"sourceMetaPath\":\"nl/adres.json\",\"sourceMetaRoot\":\"nl\",\"sourceMetaBundledUrl\":\"https://static.developer.overheid.nl/schemas/nl/adres.json?bundle=1\",\"sourceMetaIdentifier\":\"https://schemas.example.org/nl/adres\",\"sourceMetaBytes\":120,\"sourceMetaBytesBundled\":240,\"sourceMetaBaseDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaDialect\":\"https://json-schema.org/draft/2020-12/schema\",\"sourceMetaHealth\":80,\"sourceMetaDependencies\":1,\"createdAt\":\"2024-05-12T12:00:00Z\",\"lastCrawledAt\":\"2024-05-12T12:00:00Z\"},{\"id\":\"schema-object\",\"schemaUrl\":\"https://example.org/schemas/bier.schema.json\",\"title\":\"Bier\",\"description\":\"Het bier \\u003c\\u0026\\u003e dat een brouwerij produceert\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"collection\":\"demo\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"2024-05-10T12:00:00Z\",\"lastCrawledAt\":\"2024-05-10T12:00:00Z\"},{\"id\":\"schema-number\",\"title\":\"Percentage\",\"description\":\"Een percentage\",\"dialect\":\"oas-3.1\",\"rootType\":\"number\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-11T12:00:00Z\",\"lastCrawledAt\":\"2024-05-11T12:00:00Z\"},{\"id\":\"schema-leeg\",\"title\":\"Zonder inhoud\",\"dialect\":\"unknown\",\"rootType\":\"unknown\",\"contact\":{\"name\":\"\"},\"createdAt\":\"2024-05-13T12:00:00Z\",\"lastCrawledAt\":\"2024-05-13T12:00:00Z\"}]"
+  },
+  "schemas zoeken underscore": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "schemas zoeken zonder resultaat": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "20"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "v1": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "v1 health": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "v1 slash": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  }
+}
