@@ -1,9 +1,8 @@
 package database
 
 import (
-	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/models"
 	commondatabase "github.com/developer-overheid-nl/don-register-common/database"
-	_ "github.com/lib/pq"
+	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/models"
 	"gorm.io/gorm"
 )
 

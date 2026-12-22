@@ -15,9 +15,9 @@ import (
 	"strings"
 	"time"
 
+	"github.com/developer-overheid-nl/don-register-common/shortid"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/problem"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/models"
-	"github.com/teris-io/shortid"
 )
 
 // maxSchemaBytes begrenst de grootte van een op te halen JSON Schema.
@@ -157,7 +157,7 @@ func RootType(content map[string]any) string {
 // Schema en de request body.
 func BuildSchema(res *SchemaResult, requestBody models.SchemaPost, label string) *models.Schema {
 	schema := &models.Schema{
-		Id: shortid.MustGenerate(),
+		Id: shortid.New(),
 	}
 	if strings.TrimSpace(requestBody.Id) != "" {
 		schema.Id = strings.TrimSpace(requestBody.Id)

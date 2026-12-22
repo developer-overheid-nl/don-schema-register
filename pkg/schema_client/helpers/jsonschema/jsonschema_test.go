@@ -4,6 +4,7 @@ import (
 	"context"
 	"net/http"
 	"net/http/httptest"
+	"regexp"
 	"testing"
 
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/models"
@@ -167,4 +168,25 @@ func TestUpdateSchemaFromContent(t *testing.T) {
 	require.Equal(t, "Team", schema.ContactName)
 	require.NotNil(t, schema.Organisation)
 	require.Equal(t, "Example Org", schema.Organisation.Label)
+}
+
+var shortIDPattern = regexp.MustCompile(`^[0-9A-Za-z_-]{9}$`)
+
+func TestBuildSchemaGeneratesShortID(t *testing.T) {
+	res, err := ParseValidateAndHash([]byte(`{"type":"object"}`), "")
+	require.NoError(t, err)
+
+	first := BuildSchema(res, models.SchemaPost{SchemaUrl: "https://example.org/a.json"}, "")
+	second := BuildSchema(res, models.SchemaPost{SchemaUrl: "https://example.org/b.json"}, "")
+	require.Regexp(t, shortIDPattern, first.Id)
+	require.Regexp(t, shortIDPattern, second.Id)
+	require.NotEqual(t, first.Id, second.Id)
+}
+
+func TestBuildSchemaKeepsRequestedID(t *testing.T) {
+	res, err := ParseValidateAndHash([]byte(`{"type":"object"}`), "")
+	require.NoError(t, err)
+
+	schema := BuildSchema(res, models.SchemaPost{Id: " eigen-id ", SchemaUrl: "https://example.org/a.json"}, "")
+	require.Equal(t, "eigen-id", schema.Id)
 }
