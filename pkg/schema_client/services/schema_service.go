@@ -12,9 +12,9 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/developer-overheid-nl/don-register-common/env"
-	"github.com/developer-overheid-nl/don-register-common/shortid"
-	commontypesense "github.com/developer-overheid-nl/don-register-common/typesense"
+	"github.com/developer-overheid-nl/don-register-common/v2/env"
+	"github.com/developer-overheid-nl/don-register-common/v2/shortid"
+	commontypesense "github.com/developer-overheid-nl/don-register-common/v2/typesense"
 	httpclient "github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/httpclient"
 	jsonschema "github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/jsonschema"
 	problem "github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/problem"

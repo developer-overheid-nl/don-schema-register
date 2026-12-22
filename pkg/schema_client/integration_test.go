@@ -16,7 +16,6 @@ import (
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/models"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/schemas"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/services"
-	"github.com/gin-gonic/gin"
 	"github.com/stretchr/testify/require"
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"
@@ -32,8 +31,6 @@ type integrationEnv struct {
 
 func newIntegrationEnv(t *testing.T) *integrationEnv {
 	t.Helper()
-
-	gin.SetMode(gin.TestMode)
 
 	// Eigen database per run, zodat -count=N niet op oude data stuit.
 	dsn := fmt.Sprintf("file:integration%d?mode=memory&cache=shared", dbSeq.Add(1))

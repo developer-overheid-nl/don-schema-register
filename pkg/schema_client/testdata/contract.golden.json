@@ -1911,6 +1911,24 @@
     "body": "{\"id\":\"\u003cshortid\u003e\",\"title\":\"Adres\",\"description\":\"Een adres \\u003c\\u0026\\u003e\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
   },
   "schema aanmaken als yaml": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: invalid character 's' looking for beginning of value\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: invalid character 's' looking for beginning of value\"}]}"
+  },
+  "schema aanmaken body 1 MiB": {
     "status": 201,
     "headers": {
       "Api-Version": [
@@ -1926,7 +1944,7 @@
         "\u003ctime\u003e"
       ]
     },
-    "body": "{\"id\":\"\u003cshortid\u003e\",\"dialect\":\"unknown\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
+    "body": "{\"id\":\"\u003cshortid\u003e\",\"title\":\"Adres\",\"description\":\"Een adres \\u003c\\u0026\\u003e\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
   },
   "schema aanmaken body te groot": {
     "status": 400,

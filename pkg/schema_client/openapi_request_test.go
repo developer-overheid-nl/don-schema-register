@@ -34,7 +34,6 @@ var knownRequestDeviations = map[string]string{
 	"schemas lege page":                         "lege waarde betekent 'niet opgegeven'",
 	"schema aanmaken zonder content-type":       "body wordt zonder Content-Type als JSON gelezen",
 	"schema aanmaken als text/plain":            "body wordt bij elk Content-Type als JSON gelezen",
-	"schema aanmaken als yaml":                  "tonic accepteert ook YAML",
 	"schema bijwerken lege body":                "lege body wordt niet gevalideerd (geeft 403 in plaats van 400)",
 	"organisatie aanmaken via TOOI":             "OAS verwijst naar OrganisationSummary (label verplicht); de server haalt het label uit TOOI",
 	"organisatie dubbel":                        "idem",
@@ -64,7 +63,7 @@ var knownRequestDeviations = map[string]string{
 	"schema aanmaken schemaBody spaties":            "idem",
 	"schema bijwerken schemaBody geen json":         "idem",
 	"schema bijwerken schemaUrl 404":                "idem",
-	"schema aanmaken body te groot":                 "maximale bodygrootte van tonic",
+	"schema aanmaken body te groot":                 "maximale bodygrootte (MaxSchemaBodyBytes, 10 MiB)",
 	"organisatie lege body":                         "requestBody van createOrganisation is in de OAS niet required",
 	// Routering.
 	"schema bijwerken filters als id": "OAS kent PUT /schemas/filters niet (literal pad wint); de server ziet 'filters' als id",
@@ -73,8 +72,7 @@ var knownRequestDeviations = map[string]string{
 // knownResponseDeviations zijn responses die niet aan api/openapi.json
 // voldoen.
 var knownResponseDeviations = map[string]string{
-	"schema aanmaken als yaml":               "title ontbreekt als het schema geen title heeft; OAS maakt title verplicht",
-	"schema bijwerken id in body genegeerd":  "idem",
+	"schema bijwerken id in body genegeerd":  "title ontbreekt als het schema geen title heeft; OAS maakt title verplicht",
 	"schema bijwerken verkeerde organisatie": "403 staat niet in de OAS",
 	"schema bijwerken zonder eigenaar":       "403 staat niet in de OAS",
 	"schema bijwerken lege body":             "403 staat niet in de OAS",

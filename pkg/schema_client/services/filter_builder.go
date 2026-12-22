@@ -1,7 +1,7 @@
 package services
 
 import (
-	commonfilters "github.com/developer-overheid-nl/don-register-common/filters"
+	commonfilters "github.com/developer-overheid-nl/don-register-common/v2/filters"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/models"
 )
 

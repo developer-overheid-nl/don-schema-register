@@ -15,7 +15,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/developer-overheid-nl/don-register-common/shortid"
+	"github.com/developer-overheid-nl/don-register-common/v2/shortid"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/problem"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/models"
 )

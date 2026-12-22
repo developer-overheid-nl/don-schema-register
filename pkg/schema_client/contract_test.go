@@ -189,7 +189,9 @@ func contractCases() []contractCase {
 		post("schema aanmaken ongeldige json", `{"schemaBody":`),
 		post("schema aanmaken verkeerd json-type", `{"schemaBody":5}`),
 		post("schema aanmaken json array", `[]`),
-		post("schema aanmaken body te groot", `{`+adres+`,"organisationUri":"`+contractOrg+`",`+contact+`,"x":"`+strings.Repeat("a", 300*1024)+`"}`),
+		// Schema-bodies mogen tot api.MaxSchemaBodyBytes (10 MiB) groot zijn.
+		post("schema aanmaken body 1 MiB", `{`+adres+`,"organisationUri":"`+contractOrg+`",`+contact+`,"x":"`+strings.Repeat("a", 1<<20)+`"}`),
+		post("schema aanmaken body te groot", `{`+adres+`,"organisationUri":"`+contractOrg+`",`+contact+`,"x":"`+strings.Repeat("a", int(api.MaxSchemaBodyBytes))+`"}`),
 		{name: "schema aanmaken zonder content-type", method: "POST", path: "/v1/schemas",
 			body: `{` + adres + `,"organisationUri":"` + contractOrg + `",` + contact + `}`},
 		{name: "schema aanmaken als text/plain", method: "POST", path: "/v1/schemas", headers: map[string]string{"Content-Type": "text/plain"},

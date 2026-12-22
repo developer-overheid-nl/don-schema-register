@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	commontypesense "github.com/developer-overheid-nl/don-register-common/typesense"
+	commontypesense "github.com/developer-overheid-nl/don-register-common/v2/typesense"
 	httpclient "github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/httpclient"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/models"
 )

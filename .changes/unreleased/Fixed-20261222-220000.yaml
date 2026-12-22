@@ -1,0 +1,3 @@
+kind: Fixed
+body: 'De HTTP-laag draait op `net/http` met het `httpserver`-pakket uit don-register-common v2 in plaats van gin, fizz, tonic en go-playground/validator. Gedrag blijft gelijk (vastgelegd in contracttests), met drie uitzonderingen: requests worden nu gelogd, YAML-request-bodies worden niet meer geaccepteerd en schema-bodies (POST/PUT `/v1/schemas`) mogen tot 10 MiB groot zijn in plaats van 256 KiB.'
+time: 2026-12-22T22:00:00.000000+01:00
