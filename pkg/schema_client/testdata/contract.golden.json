@@ -1947,7 +1947,7 @@
     "body": "{\"id\":\"\u003cshortid\u003e\",\"title\":\"Adres\",\"description\":\"Een adres \\u003c\\u0026\\u003e\",\"dialect\":\"2020-12\",\"rootType\":\"object\",\"contact\":{\"name\":\"Team\",\"url\":\"https://example.org\",\"email\":\"team@example.org\"},\"createdAt\":\"\u003cnow\u003e\",\"lastCrawledAt\":\"\u003cnow\u003e\"}"
   },
   "schema aanmaken body te groot": {
-    "status": 400,
+    "status": 413,
     "headers": {
       "Api-Version": [
         "1.0.0"
@@ -1962,7 +1962,7 @@
         "\u003ctime\u003e"
       ]
     },
-    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"binding error: error parsing request body: http: request body too large\",\"errors\":[{\"in\":\"body\",\"location\":\"#/\",\"code\":\"invalid\",\"detail\":\"binding error: error parsing request body: http: request body too large\"}]}"
+    "body": "{\"title\":\"Request body too large\",\"status\":413,\"detail\":\"The request body must not exceed 10485760 bytes.\"}"
   },
   "schema aanmaken contact half": {
     "status": 400,

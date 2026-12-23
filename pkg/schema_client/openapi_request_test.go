@@ -63,7 +63,6 @@ var knownRequestDeviations = map[string]string{
 	"schema aanmaken schemaBody spaties":            "idem",
 	"schema bijwerken schemaBody geen json":         "idem",
 	"schema bijwerken schemaUrl 404":                "idem",
-	"schema aanmaken body te groot":                 "maximale bodygrootte (MaxSchemaBodyBytes, 10 MiB)",
 	"organisatie lege body":                         "requestBody van createOrganisation is in de OAS niet required",
 	// Routering.
 	"schema bijwerken filters als id": "OAS kent PUT /schemas/filters niet (literal pad wint); de server ziet 'filters' als id",
