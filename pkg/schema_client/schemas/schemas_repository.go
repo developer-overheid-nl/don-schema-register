@@ -6,8 +6,8 @@ import (
 	"log"
 	"strings"
 
-	commonpagination "github.com/developer-overheid-nl/don-register-common/pagination"
-	commonquery "github.com/developer-overheid-nl/don-register-common/query"
+	commonpagination "github.com/developer-overheid-nl/don-register-common/v2/pagination"
+	commonquery "github.com/developer-overheid-nl/don-register-common/v2/query"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/models"
 	"gorm.io/gorm"
 )

@@ -6,12 +6,12 @@ import (
 	"fmt"
 	"net/http"
 
-	commonpagination "github.com/developer-overheid-nl/don-register-common/pagination"
+	"github.com/developer-overheid-nl/don-register-common/v2/httpserver"
+	commonpagination "github.com/developer-overheid-nl/don-register-common/v2/pagination"
 	problem "github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/problem"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/util"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/models"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/services"
-	"github.com/gin-gonic/gin"
 )
 
 // SchemaController binds HTTP requests to the SchemaController
@@ -25,21 +25,20 @@ func NewSchemaController(s *services.SchemaService) *SchemaController {
 }
 
 // ListSchemas handles GET /schemas
-func (c *SchemaController) ListSchemas(ctx *gin.Context, p *models.ListSchemasParams) ([]models.SchemaSummary, error) {
+func (c *SchemaController) ListSchemas(w http.ResponseWriter, r *http.Request, p *models.ListSchemasParams) ([]models.SchemaSummary, error) {
 	p.Page, p.PerPage = normalizePagination(p.Page, p.PerPage)
-	p.BaseURL = ctx.FullPath()
-	dtos, pagination, err := c.Service.ListSchemas(ctx.Request.Context(), p)
+	dtos, pagination, err := c.Service.ListSchemas(r.Context(), p)
 	if err != nil {
 		return nil, err
 	}
-	util.SetPaginationHeaders(ctx.Request, ctx.Header, pagination)
+	util.SetPaginationHeaders(r, w.Header().Set, pagination)
 
 	return dtos, nil
 }
 
 // RetrieveSchema handles GET /schemas/:id
-func (c *SchemaController) RetrieveSchema(ctx *gin.Context, params *models.SchemaParams) (*models.SchemaDetail, error) {
-	schema, err := c.Service.RetrieveSchema(ctx.Request.Context(), params.Id)
+func (c *SchemaController) RetrieveSchema(_ http.ResponseWriter, r *http.Request, params *models.SchemaParams) (*models.SchemaDetail, error) {
+	schema, err := c.Service.RetrieveSchema(r.Context(), params.Id)
 	if err != nil {
 		return nil, err
 	}
@@ -51,39 +50,35 @@ func (c *SchemaController) RetrieveSchema(ctx *gin.Context, params *models.Schem
 
 // RetrieveSchemaContent handles GET /schemas/:id/schema.json and serves the
 // raw stored JSON Schema with the application/schema+json content type. This
-// is registered as a plain gin handler (not via tonic) so it can control the
+// is a plain handler (not an httpserver.Endpoint) so it can control the
 // response body and content type directly.
-func (c *SchemaController) RetrieveSchemaContent(ctx *gin.Context) {
-	schema, err := c.Service.RetrieveSchemaModel(ctx.Request.Context(), ctx.Param("id"))
+func (c *SchemaController) RetrieveSchemaContent(w http.ResponseWriter, r *http.Request) {
+	schema, err := c.Service.RetrieveSchemaModel(r.Context(), r.PathValue("id"))
 	if err != nil {
 		var p problem.ProblemJSON
 		if errors.As(err, &p) {
-			writeProblem(ctx, p)
+			httpserver.WriteProblem(w, p)
 			return
 		}
-		writeProblem(ctx, problem.NewInternalServerError(err.Error()))
+		httpserver.WriteProblem(w, problem.NewInternalServerError(err.Error()))
 		return
 	}
 	if schema == nil || len(schema.Content) == 0 {
-		writeProblem(ctx, problem.NewNotFound("Resource does not exist"))
+		httpserver.WriteProblem(w, problem.NewNotFound("Resource does not exist"))
 		return
 	}
 	payload, err := json.MarshalIndent(schema.Content, "", "  ")
 	if err != nil {
-		writeProblem(ctx, problem.NewInternalServerError("kan schema niet serialiseren: "+err.Error()))
+		httpserver.WriteProblem(w, problem.NewInternalServerError("kan schema niet serialiseren: "+err.Error()))
 		return
 	}
-	ctx.Data(http.StatusOK, "application/schema+json", payload)
-}
-
-// writeProblem schrijft een ProblemJSON als application/problem+json.
-func writeProblem(ctx *gin.Context, p problem.ProblemJSON) {
-	ctx.Header("Content-Type", "application/problem+json")
-	ctx.JSON(p.Status, p)
+	w.Header().Set("Content-Type", "application/schema+json")
+	w.WriteHeader(http.StatusOK)
+	_, _ = w.Write(payload)
 }
 
 // CreateSchema handles POST /schemas
-func (c *SchemaController) CreateSchema(ctx *gin.Context, body *models.SchemaPost) (*models.SchemaSummary, error) {
+func (c *SchemaController) CreateSchema(_ http.ResponseWriter, _ *http.Request, body *models.SchemaPost) (*models.SchemaSummary, error) {
 	created, err := c.Service.CreateSchemaFromInput(*body)
 	if err != nil {
 		return nil, err
@@ -92,8 +87,8 @@ func (c *SchemaController) CreateSchema(ctx *gin.Context, body *models.SchemaPos
 }
 
 // UpdateSchema handles PUT /schemas/:id
-func (c *SchemaController) UpdateSchema(ctx *gin.Context, body *models.UpdateSchemaInput) (*models.SchemaSummary, error) {
-	updated, err := c.Service.UpdateSchemaFromInput(ctx.Request.Context(), body)
+func (c *SchemaController) UpdateSchema(_ http.ResponseWriter, r *http.Request, body *models.UpdateSchemaInput) (*models.SchemaSummary, error) {
+	updated, err := c.Service.UpdateSchemaFromInput(r.Context(), body)
 	if errors.Is(err, services.ErrNeedsPost) {
 		return nil, problem.NewNotFound(fmt.Sprintf("'%s' moet als nieuw schema geregistreerd worden via POST", body.SchemaUrl))
 	}
@@ -104,27 +99,26 @@ func (c *SchemaController) UpdateSchema(ctx *gin.Context, body *models.UpdateSch
 }
 
 // ListSchemaFilters handles GET /schemas/filters
-func (c *SchemaController) ListSchemaFilters(ctx *gin.Context, p *models.SchemaFiltersParams) ([]models.FilterGroup, error) {
-	return c.Service.GetSchemaFilters(ctx.Request.Context(), p)
+func (c *SchemaController) ListSchemaFilters(_ http.ResponseWriter, r *http.Request, p *models.SchemaFiltersParams) ([]models.FilterGroup, error) {
+	return c.Service.GetSchemaFilters(r.Context(), p)
 }
 
 // ListOrganisations handles GET /organisations
-func (c *SchemaController) ListOrganisations(ctx *gin.Context, p *models.ListOrganisationsParams) ([]models.OrganisationSummary, error) {
+func (c *SchemaController) ListOrganisations(w http.ResponseWriter, r *http.Request, p *models.ListOrganisationsParams) ([]models.OrganisationSummary, error) {
 	p.Page, p.PerPage = normalizePagination(p.Page, p.PerPage)
 	p.PerPage = 100
-	p.BaseURL = ctx.FullPath()
-	orgs, pagination, err := c.Service.ListOrganisations(ctx.Request.Context(), p)
+	orgs, pagination, err := c.Service.ListOrganisations(r.Context(), p)
 	if err != nil {
 		return nil, err
 	}
-	util.SetPaginationHeaders(ctx.Request, ctx.Header, pagination)
+	util.SetPaginationHeaders(r, w.Header().Set, pagination)
 
 	return orgs, nil
 }
 
 // CreateOrganisation handles POST /organisations
-func (c *SchemaController) CreateOrganisation(ctx *gin.Context, body *models.Organisation) (*models.Organisation, error) {
-	created, err := c.Service.CreateOrganisation(ctx.Request.Context(), body)
+func (c *SchemaController) CreateOrganisation(_ http.ResponseWriter, r *http.Request, body *models.Organisation) (*models.Organisation, error) {
+	created, err := c.Service.CreateOrganisation(r.Context(), body)
 	if err != nil {
 		return nil, err
 	}

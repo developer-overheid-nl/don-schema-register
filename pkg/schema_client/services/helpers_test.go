@@ -3,6 +3,7 @@ package services
 import (
 	"errors"
 	"net/http"
+	"regexp"
 	"testing"
 
 	problem "github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/problem"
@@ -67,5 +68,39 @@ func TestSourceMetaPublicSchemaURLUsesConfiguredBase(t *testing.T) {
 	want := "https://static.don.projects.digilab.network/schemas/api-register/pdok/Test%20Schema"
 	if got != want {
 		t.Fatalf("sourceMetaPublicSchemaURL() = %q, want %q", got, want)
+	}
+}
+
+func TestSourceMetaPublicSchemaURLFallsBackToDefault(t *testing.T) {
+	for _, value := range []string{"", "   "} {
+		t.Setenv("SOURCEMETA_PUBLIC_SCHEMA_BASE_URL", value)
+
+		got := sourceMetaPublicSchemaURL("/schemas/api-register/pdok/Test Schema")
+		want := "https://static.developer.overheid.nl/schemas/api-register/pdok/Test%20Schema"
+		if got != want {
+			t.Fatalf("sourceMetaPublicSchemaURL() with %q = %q, want %q", value, got, want)
+		}
+	}
+}
+
+func TestSourceMetaPublicSchemaURLTrimsConfiguredBase(t *testing.T) {
+	t.Setenv("SOURCEMETA_PUBLIC_SCHEMA_BASE_URL", "  https://example.org/basis/  ")
+
+	got := sourceMetaPublicSchemaURL("schemas/a/b")
+	want := "https://example.org/basis/a/b"
+	if got != want {
+		t.Fatalf("sourceMetaPublicSchemaURL() = %q, want %q", got, want)
+	}
+}
+
+func TestSourceMetaSchemaIDIsShortID(t *testing.T) {
+	pattern := regexp.MustCompile(`^[0-9A-Za-z_-]{9}$`)
+	first := sourceMetaSchemaID("a")
+	second := sourceMetaSchemaID("a")
+	if !pattern.MatchString(first) || !pattern.MatchString(second) {
+		t.Fatalf("sourceMetaSchemaID() = %q, %q; want 9 URL-safe characters", first, second)
+	}
+	if first == second {
+		t.Fatalf("sourceMetaSchemaID() gave the same ID twice: %q", first)
 	}
 }

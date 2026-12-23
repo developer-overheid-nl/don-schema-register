@@ -12,7 +12,6 @@ import (
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/models"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/schemas"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/services"
-	"github.com/gin-gonic/gin"
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"
 	"gorm.io/gorm/logger"
@@ -20,7 +19,6 @@ import (
 
 func newTestController(t *testing.T) (*SchemaController, schemas.SchemasRepository) {
 	t.Helper()
-	gin.SetMode(gin.TestMode)
 	db, err := gorm.Open(sqlite.Open(":memory:"), &gorm.Config{
 		Logger: logger.Default.LogMode(logger.Silent),
 	})
@@ -34,11 +32,8 @@ func newTestController(t *testing.T) (*SchemaController, schemas.SchemasReposito
 	return NewSchemaController(services.NewSchemaService(repo)), repo
 }
 
-func newGinContext(method, target string) (*gin.Context, *httptest.ResponseRecorder) {
-	rec := httptest.NewRecorder()
-	ctx, _ := gin.CreateTestContext(rec)
-	ctx.Request = httptest.NewRequest(method, target, nil)
-	return ctx, rec
+func newRequest(method, target string) (*httptest.ResponseRecorder, *http.Request) {
+	return httptest.NewRecorder(), httptest.NewRequest(method, target, nil)
 }
 
 func seedHandlerSchema(t *testing.T, repo schemas.SchemasRepository) models.Schema {
@@ -66,9 +61,9 @@ func seedHandlerSchema(t *testing.T, repo schemas.SchemasRepository) models.Sche
 func TestListSchemasSetsPaginationHeaders(t *testing.T) {
 	controller, repo := newTestController(t)
 	seedHandlerSchema(t, repo)
-	ctx, rec := newGinContext(http.MethodGet, "/v1/schemas")
+	rec, req := newRequest(http.MethodGet, "/v1/schemas")
 
-	result, err := controller.ListSchemas(ctx, &models.ListSchemasParams{Page: -1, PerPage: 500})
+	result, err := controller.ListSchemas(rec, req, &models.ListSchemasParams{Page: -1, PerPage: 500})
 	if err != nil {
 		t.Fatalf("ListSchemas() error = %v", err)
 	}
@@ -83,9 +78,9 @@ func TestListSchemasSetsPaginationHeaders(t *testing.T) {
 func TestRetrieveSchema(t *testing.T) {
 	controller, repo := newTestController(t)
 	seedHandlerSchema(t, repo)
-	ctx, _ := newGinContext(http.MethodGet, "/v1/schemas/schema-1")
+	rec, req := newRequest(http.MethodGet, "/v1/schemas/schema-1")
 
-	detail, err := controller.RetrieveSchema(ctx, &models.SchemaParams{Id: "schema-1"})
+	detail, err := controller.RetrieveSchema(rec, req, &models.SchemaParams{Id: "schema-1"})
 	if err != nil {
 		t.Fatalf("RetrieveSchema() error = %v", err)
 	}
@@ -93,7 +88,7 @@ func TestRetrieveSchema(t *testing.T) {
 		t.Fatalf("detail = %#v, want Bier schema", detail)
 	}
 
-	_, err = controller.RetrieveSchema(ctx, &models.SchemaParams{Id: "missing"})
+	_, err = controller.RetrieveSchema(rec, req, &models.SchemaParams{Id: "missing"})
 	var p problem.ProblemJSON
 	if !errors.As(err, &p) || p.Status != http.StatusNotFound {
 		t.Fatalf("error = %v, want not found problem", err)
@@ -103,10 +98,10 @@ func TestRetrieveSchema(t *testing.T) {
 func TestRetrieveSchemaContent(t *testing.T) {
 	controller, repo := newTestController(t)
 	seedHandlerSchema(t, repo)
-	ctx, rec := newGinContext(http.MethodGet, "/v1/schemas/schema-1/schema.json")
-	ctx.Params = gin.Params{{Key: "id", Value: "schema-1"}}
+	rec, req := newRequest(http.MethodGet, "/v1/schemas/schema-1/schema.json")
+	req.SetPathValue("id", "schema-1")
 
-	controller.RetrieveSchemaContent(ctx)
+	controller.RetrieveSchemaContent(rec, req)
 
 	if rec.Code != http.StatusOK {
 		t.Fatalf("status = %d, want 200; body=%s", rec.Code, rec.Body.String())
@@ -121,9 +116,9 @@ func TestRetrieveSchemaContent(t *testing.T) {
 
 func TestCreateAndListOrganisations(t *testing.T) {
 	controller, _ := newTestController(t)
-	ctx, rec := newGinContext(http.MethodPost, "/v1/organisations")
+	rec, req := newRequest(http.MethodPost, "/v1/organisations")
 
-	created, err := controller.CreateOrganisation(ctx, &models.Organisation{
+	created, err := controller.CreateOrganisation(rec, req, &models.Organisation{
 		Uri:   "https://example.org/org",
 		Label: "Example Org",
 	})
@@ -134,7 +129,7 @@ func TestCreateAndListOrganisations(t *testing.T) {
 		t.Fatalf("created = %#v", created)
 	}
 
-	orgs, err := controller.ListOrganisations(ctx, &models.ListOrganisationsParams{})
+	orgs, err := controller.ListOrganisations(rec, req, &models.ListOrganisationsParams{})
 	if err != nil {
 		t.Fatalf("ListOrganisations() error = %v", err)
 	}
@@ -149,9 +144,9 @@ func TestCreateAndListOrganisations(t *testing.T) {
 func TestListSchemaFilters(t *testing.T) {
 	controller, repo := newTestController(t)
 	seedHandlerSchema(t, repo)
-	ctx, _ := newGinContext(http.MethodGet, "/v1/schemas/filters")
+	rec, req := newRequest(http.MethodGet, "/v1/schemas/filters")
 
-	groups, err := controller.ListSchemaFilters(ctx, &models.SchemaFiltersParams{})
+	groups, err := controller.ListSchemaFilters(rec, req, &models.SchemaFiltersParams{})
 	if err != nil {
 		t.Fatalf("ListSchemaFilters() error = %v", err)
 	}
@@ -172,9 +167,9 @@ func TestCreateSchemaAndUpdateNeedsPost(t *testing.T) {
 	if err := repo.SaveOrganisatie(org); err != nil {
 		t.Fatal(err)
 	}
-	ctx, _ := newGinContext(http.MethodPost, "/v1/schemas")
+	rec, req := newRequest(http.MethodPost, "/v1/schemas")
 
-	created, err := controller.CreateSchema(ctx, &models.SchemaPost{
+	created, err := controller.CreateSchema(rec, req, &models.SchemaPost{
 		SchemaBody:      `{"title":"Bier","type":"object"}`,
 		OrganisationUri: org.Uri,
 		Contact:         models.Contact{Name: "Team", Email: "team@example.org", URL: "https://example.org/team"},
@@ -186,7 +181,7 @@ func TestCreateSchemaAndUpdateNeedsPost(t *testing.T) {
 		t.Fatalf("created = %#v, want Bier", created)
 	}
 
-	_, err = controller.UpdateSchema(ctx, &models.UpdateSchemaInput{
+	_, err = controller.UpdateSchema(rec, req, &models.UpdateSchemaInput{
 		Id:              "missing",
 		SchemaUrl:       "https://example.org/schema.json",
 		OrganisationUri: org.Uri,

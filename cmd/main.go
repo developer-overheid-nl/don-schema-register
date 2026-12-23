@@ -7,11 +7,9 @@ import (
 	"net/url"
 	"os"
 
+	"github.com/developer-overheid-nl/don-register-common/v2/env"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/handler"
 	util "github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/util"
-
-	"github.com/joho/godotenv"
-	_ "github.com/lib/pq"
 
 	api "github.com/developer-overheid-nl/don-schema-register/pkg/schema_client"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/database"
@@ -21,7 +19,7 @@ import (
 )
 
 func main() {
-	if err := godotenv.Load(); err != nil && !os.IsNotExist(err) {
+	if err := env.Load(); err != nil {
 		log.Fatal("Error loading .env file ", err)
 	}
 

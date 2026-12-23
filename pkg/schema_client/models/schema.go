@@ -12,8 +12,8 @@ package models
 import (
 	"time"
 
-	commonfilters "github.com/developer-overheid-nl/don-register-common/filters"
-	commonpagination "github.com/developer-overheid-nl/don-register-common/pagination"
+	commonfilters "github.com/developer-overheid-nl/don-register-common/v2/filters"
+	commonpagination "github.com/developer-overheid-nl/don-register-common/v2/pagination"
 )
 
 type Contact struct {
@@ -124,36 +124,34 @@ type SourceMetaSchemaMetadata struct {
 
 type SchemaPost struct {
 	Id              string  `json:"id,omitempty"`
-	SchemaUrl       string  `json:"schemaUrl" binding:"required_without=SchemaBody,omitempty,url"`
-	SchemaBody      string  `json:"schemaBody,omitempty" binding:"required_without=SchemaUrl"`
-	OrganisationUri string  `json:"organisationUri" binding:"required,url"`
+	SchemaUrl       string  `json:"schemaUrl"`
+	SchemaBody      string  `json:"schemaBody,omitempty"`
+	OrganisationUri string  `json:"organisationUri"`
 	Contact         Contact `json:"contact"`
 }
 
 type UpdateSchemaInput struct {
-	Id              string  `path:"id"`
-	SchemaUrl       string  `json:"schemaUrl" binding:"required_without=SchemaBody,omitempty,url"`
+	Id              string  `json:"-"` // uit het pad
+	SchemaUrl       string  `json:"schemaUrl"`
 	SchemaBody      string  `json:"schemaBody,omitempty"`
-	OrganisationUri string  `json:"organisationUri" binding:"required,url"`
+	OrganisationUri string  `json:"organisationUri"`
 	Contact         Contact `json:"contact"`
 }
 
 type ListSchemasSearchParams struct {
-	Page         int     `query:"page" validate:"omitempty,min=1"`
-	PerPage      int     `query:"perPage" validate:"omitempty,min=1,max=100"`
-	Organisation *string `query:"organisation"`
-	Query        string  `query:"q" binding:"required"`
-	BaseURL      string
+	Page         int
+	PerPage      int
+	Organisation *string
+	Query        string
 }
 
 type ListSchemasParams struct {
-	Page         int      `query:"page" validate:"omitempty,min=1"`
-	PerPage      int      `query:"perPage" validate:"omitempty,min=1,max=100"`
-	Organisation *string  `query:"organisation"`
-	Query        string   `query:"q"`
-	Dialect      []string `query:"dialect"`
-	RootType     []string `query:"rootType"`
-	BaseURL      string
+	Page         int
+	PerPage      int
+	Organisation *string
+	Query        string
+	Dialect      []string
+	RootType     []string
 }
 
 func (p *ListSchemasParams) SchemaFilters() *SchemaFiltersParams {
@@ -168,7 +166,7 @@ func (p *ListSchemasParams) SchemaFilters() *SchemaFiltersParams {
 }
 
 type SchemaParams struct {
-	Id string `path:"id"`
+	Id string
 }
 
 // Pagination, FilterOption, FilterGroup en FilterCount worden gedeeld via
@@ -188,8 +186,8 @@ type SchemaFilterCounts struct {
 }
 
 type SchemaFiltersParams struct {
-	Organisation *string  `query:"organisation"`
-	Query        string   `query:"q"`
-	Dialect      []string `query:"dialect"`
-	RootType     []string `query:"rootType"`
+	Organisation *string
+	Query        string
+	Dialect      []string
+	RootType     []string
 }

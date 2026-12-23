@@ -7,20 +7,20 @@ import (
 	"log"
 	"net/http"
 	"net/url"
-	"os"
 	"path"
 	"strings"
 	"time"
 	"unicode/utf8"
 
-	commontypesense "github.com/developer-overheid-nl/don-register-common/typesense"
+	"github.com/developer-overheid-nl/don-register-common/v2/env"
+	"github.com/developer-overheid-nl/don-register-common/v2/shortid"
+	commontypesense "github.com/developer-overheid-nl/don-register-common/v2/typesense"
 	httpclient "github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/httpclient"
 	jsonschema "github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/jsonschema"
 	problem "github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/problem"
 	util "github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/helpers/util"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/models"
 	"github.com/developer-overheid-nl/don-schema-register/pkg/schema_client/schemas"
-	"github.com/teris-io/shortid"
 )
 
 // fetchOrigin wordt als Origin-header meegestuurd bij het ophalen van schemas.
@@ -458,7 +458,7 @@ func withSourceMetaDependencySchema(
 }
 
 func sourceMetaSchemaID(identifier string) string {
-	return shortid.MustGenerate()
+	return shortid.New()
 }
 
 func sourceMetaSchemaFrontendPath(id string) string {
@@ -466,10 +466,7 @@ func sourceMetaSchemaFrontendPath(id string) string {
 }
 
 func sourceMetaPublicSchemaURL(sourceMetaPath string) string {
-	baseURL := strings.TrimSpace(os.Getenv("SOURCEMETA_PUBLIC_SCHEMA_BASE_URL"))
-	if baseURL == "" {
-		baseURL = defaultSourceMetaPublicSchemaBaseURL
-	}
+	baseURL := env.String("SOURCEMETA_PUBLIC_SCHEMA_BASE_URL", defaultSourceMetaPublicSchemaBaseURL)
 	u, err := url.Parse(baseURL)
 	if err != nil {
 		return strings.TrimRight(baseURL, "/") + "/" + escapedPath(sourceMetaPath)
